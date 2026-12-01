@@ -1,0 +1,12 @@
+name: Yayayuricraft4
+version: '1.0'
+main: server.cat.yayayuricraft4.Yayayuricraft4
+api-version: '1.21'
+description: Sistema d'equips secrets i fase final Hardcore
+commands:
+  team:
+    description: Consulta el teu equip, inicia o reverteix la fase final
+    usage: /team [iniciar|revertir|jugador]
+  color:
+    description: Consulta el teu color d'equip
+    usage: /color [jugador]
